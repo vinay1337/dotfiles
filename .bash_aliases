@@ -1,17 +1,23 @@
-
 #---------#
 # ALIASES #
 #---------#
 
-alias diff="diff --color"
+## Configs
+alias bashrc='vim ~/.bashrc && source ~/.bashrc'
+alias bash_aliases='vim ~/.bash_aliases && source ~/.bash_aliases'
+alias vimrc='vim ~/.vimrc'
 
+## Python
+alias svba="source .venv/bin/activate"
 alias pcr="pre-commit run"
 alias pcra="pre-commit run -a"
 alias pyt="pytest"
 alias pyts="pytest --capture=tee-sys"
+alias rmypy="rm .mypy_cache -rf"  # Delete .mypy_cache if it gets corrupted
 
-alias vim='nvim'
-
+## Common
+alias diff="diff --color"
+# alias vim='nvim'
 alias cls='clear'
 
 ## Prevents accidentally nuking files
@@ -25,19 +31,23 @@ alias h='history'
 alias j='jobs -l'
 alias ..='cd ..'
 
-## The 'ls' family
-alias ls='exa --group-directories-first'
-alias ll='ls -l --git'
-alias la='ll -a'
-alias d='exa -la'
-alias tree='exa -T'
-# alias ls='ls -h --color=auto'
-# alias ll='ls -lv --group-directories-first'
-# alias lm='ll | less'
-# alias la='ll -A'
-# alias d='ll -A'
-# alias tree='tree -Csuh'
+# ls / exa
+# If 'exa' installed
+# alias ls='exa --group-directories-first'
+# alias ll='ls -l --git'
+# alias la='ll -a'
+# alias d='exa -la'
+# alias tree='exa -T'
 
+# The 'ls' family
+alias ls='ls -h --color=auto --group-directories-first'
+alias ll='ls -lv'
+alias la='ll -a'
+alias d='ll -A'
+# alias lm='ll | less'
+alias tree='tree -Csuh'
+
+## Git
 alias gts='git status'
 alias gtl='git log'
 alias gtf='git fetch'
@@ -46,13 +56,15 @@ alias gps='git rev-parse HEAD'
 alias grh='git rev-parse HEAD'
 alias gco='git checkout'
 alias gri='git rebase -i'
-
-alias bashrc='vim ~/.bashrc && source ~/.bashrc'
-alias bash_aliases='vim ~/.bash_aliases && source ~/.bash_aliases'
-alias vimrc='vim ~/.vimrc'
-# alias rpi='telnet rpi-11a087 2001'
-# export RPI='rpi-5cacb0'
-# alias SSH='ssh root@$RPI'
+alias grc='git rebase --continue'
+alias grs='git restore --staged'
+alias gcm='git commit -m'
+alias griom='git rebase -i origin/main'
+alias griod='git rebase -i origin/dev'
+alias gds='git diff --staged'
 
 ## Versal
-alias bootgen="~/versal/Vivado/2023.1/bin/bootgen"
+# alias bootgen="~/versal/Vivado/2023.1/bin/bootgen"
+
+## Robot Framework
+# alias robocopy="cp *.{xml,html} ~/vjanardhanam/private/Robot/"

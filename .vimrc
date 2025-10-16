@@ -1,4 +1,4 @@
-execute pathogen#infect()
+" execute pathogen#infect()
 
 syntax on
 filetype plugin indent on
@@ -23,7 +23,7 @@ set wrap!
 set hidden
 
 "let g:gruvbox_contrast_dark = 'medium'
-autocmd vimenter * colorscheme gruvbox
+" autocmd vimenter * colorscheme gruvbox
 set background=dark
 
 "set cursorline
